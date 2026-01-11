@@ -1,0 +1,331 @@
+<mxfile host="app.diagrams.net" modified="2026-01-11T00:00:00.000Z" agent="ChatGPT" version="22.1.0">
+  <diagram id="HEXAPP_STEP_FLOW" name="Flujo UX completo (App Hexágonos) - Paso a paso">
+    <mxGraphModel dx="2200" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2800" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- =========================
+             SWIMLANES
+        ========================== -->
+        <mxCell id="SL1" value="A) Entrada, cuenta, roles, monetización" style="swimlane;horizontal=0;startSize=40;fillColor=#f7f7f7;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="520" height="1540" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="SL2" value="B) Configuración inicial (estructura, hábitos que cuentan, modos)" style="swimlane;horizontal=0;startSize=40;fillColor=#f7f7f7;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="20" width="560" height="1540" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="SL3" value="C) Flujo diario (núcleo: hexágono + checklist + timeline)" style="swimlane;horizontal=0;startSize=40;fillColor=#f7f7f7;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="20" width="680" height="1540" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="SL4" value="D) Vistas (semanal/mensual/anual) + extras (álbum/recordatorios/pensamientos) + sync" style="swimlane;horizontal=0;startSize=40;fillColor=#f7f7f7;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="20" width="940" height="1540" as="geometry"/>
+        </mxCell>
+
+        <!-- =========================
+             A) ENTRADA / CUENTA / ROLES / MONETIZACIÓN
+        ========================== -->
+
+        <mxCell id="A1" value="Inicio\nUsuario abre la app" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;fontStyle=1;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="70" width="460" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A2" value="¿Hay conexión a internet?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="155" y="150" width="210" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A3" value="Modo OFFLINE (individual)\nCargar datos locales\n(último estado guardado)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="290" width="460" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A4" value="Modo ONLINE\nSincronizar (si hay cuenta)\n+ validar suscripción\n+ funciones compartidas" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="390" width="460" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A5" value="¿Usuario tiene cuenta iniciada?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="155" y="500" width="210" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A6" value="Registro / Login\nEmail + contraseña\nRecuperación de acceso" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="650" width="460" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A7" value="Seleccionar rol\n(permite activar capacidades)\nEstándar / Numérico / Empresa" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;fontStyle=1;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="760" width="460" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A8" value="Rol estándar\nSin datos numéricos\nUso personal" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="850" width="460" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A9" value="Rol numérico\nPermite valores numéricos\n(p.ej. ingresos) por objetivo\n+ estadísticas" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="930" width="460" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A10" value="Rol empresa\nEspacio equipo\nObjetivos compartidos\nAsignación por persona\nProgreso agregado" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="1040" width="460" height="95" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A11" value="Monetización\nGratis: anuncios discretos\nPremium: sin anuncios (anual principal + mensual)\nEmpresa: suscripción (sin anuncios)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="1155" width="460" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A12" value="¿Usuario premium?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="155" y="1275" width="210" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A13" value="Mostrar anuncios discretos\n(no intrusivos)\n(solo en versión gratuita)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="1420" width="460" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="A14" value="Sin anuncios\n(premium/empresa)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL1">
+          <mxGeometry x="30" y="1510" width="460" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Edges A -->
+        <mxCell id="eA1A2" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A1" target="A2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA2A3" value="No" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A2" target="A3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA2A4" value="Sí" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A2" target="A4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA3A5" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A3" target="A5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA4A5" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A4" target="A5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA5A6" value="No" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A5" target="A6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA6A7" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A6" target="A7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA5A7" value="Sí" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A5" target="A7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA7A8" value="Estándar" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A7" target="A8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA7A9" value="Numérico" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A7" target="A9"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA7A10" value="Empresa" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A7" target="A10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA7A11" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A7" target="A11"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA11A12" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A11" target="A12"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA12A13" value="No" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A12" target="A13"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eA12A14" value="Sí" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL1" source="A12" target="A14"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- =========================
+             B) CONFIGURACIÓN INICIAL
+        ========================== -->
+
+        <mxCell id="B1" value="Primer uso / Ajustes\n(Configuración inicial o editable)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;fontStyle=1;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="70" width="500" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B2" value="Configurar modo visual\nModo color (verde/amarillo-rojo)\nModo neutro (sin color)\n(Editable en cualquier momento)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="150" width="500" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B3" value="Crear estructura del día\nAñadir objetivos generales\ncon hora inicio/fin\n(ordenados por tiempo)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="260" width="500" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B4" value="Definir si objetivo 'cuenta' como hábito\n(afecta color/rachas/recompensas)\nvs. solo informativo (no computa)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="370" width="500" height="95" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B5" value="Detalle de objetivo (opcional)\nObjetivos específicos/subtareas\nNotas/parametrización\nEj.: Gym→Pierna→ejercicios\nEj.: Clase→Matemáticas/Inglés" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="485" width="500" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B6" value="Configurar notificaciones\nPor objetivo y franja horaria\nAl pulsar notificación → abrir objetivo" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="615" width="500" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B7" value="Configurar recompensas (opcional)\nReglas:\n- días consecutivos\n- nº hexágonos verdes\n- periodo (1→15)\nDesbloqueo visual, no ejecución" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="725" width="500" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B8" value="Configurar foto por objetivo (opcional)\nActivar recordatorio en objetivos\nCaptura doble cámara simultánea\n(trasera + overlay frontal)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="855" width="500" height="95" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B9" value="Rol empresa (si aplica)\nCrear/entrar a equipo\nPor invitación o código\nAsignar objetivos a empleados\nProgreso agregado responsable" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="970" width="500" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B10" value="Rol numérico (si aplica)\nActivar datos numéricos\nAsociar valores a objetivos\nMostrar estadísticas (totales)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="1095" width="500" height="95" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B11" value="Listo → ir a Vista diaria\n(la estructura ya está definida)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;fontStyle=1;" vertex="1" parent="SL2">
+          <mxGeometry x="30" y="1210" width="500" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Edges B -->
+        <mxCell id="eB1B2" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B1" target="B2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eB2B3" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B2" target="B3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eB3B4" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B3" target="B4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eB4B5" value="si quiere detalle" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B4" target="B5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eB4B6" value="notificaciones" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B4" target="B6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eB6B7" value="recompensas" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B6" target="B7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eB7B8" value="foto por objetivo" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B7" target="B8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eB8B9" value="si rol empresa" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B8" target="B9"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eB8B10" value="si rol numérico" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B8" target="B10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eB10B11" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL2" source="B10" target="B11"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- =========================
+             C) FLUJO DIARIO (NÚCLEO)
+        ========================== -->
+
+        <mxCell id="C1" value="Vista diaria (Home)\n1 hexágono = día actual\nChecklist interno con horas\nTimeline del día + progreso visual" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;fontStyle=1;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="70" width="620" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C2" value="¿Día ya tiene estructura (objetivos)?\n(Si no, crearla)" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="235" y="180" width="210" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C3" value="Crear objetivo general\nNombre + hora inicio/fin\nUbicado en checklist del hexágono" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="320" width="620" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C4" value="Configurar objetivo\n¿Cuenta como hábito?\nSí: afecta a estado del día\nNo: solo informativo" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="420" width="620" height="85" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C5" value="Detalle objetivo (opcional)\nPulsar objetivo general → abrir detalle\nAñadir objetivos específicos/subtareas\nNotas/parametrización" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="525" width="620" height="95" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C6" value="Durante el día\nUsuario ejecuta objetivos según horario\nApp muestra 'qué toca ahora'\n(opcional por notificaciones)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="640" width="620" height="85" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C7" value="Completar objetivo\nCheck / uncheck\n(para objetivos en checklist)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="745" width="620" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C8" value="¿Foto por objetivo activada?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="235" y="835" width="210" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C9" value="Tomar foto (por objetivo)\nCaptura doble cámara simultánea\nTrasera + overlay frontal\nGuardar: día + objetivo\n(visible en vista Álbum)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="975" width="620" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C10" value="Recalcular estado del día\nSolo objetivos que 'cuentan'\nVerde: todos completos\nAmarillo/Naranja: parcial\nRojo: ninguno\n(ó modo neutro sin color)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="1095" width="620" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C11" value="Actualizar rachas + recompensas\nRachas (días consecutivos)\nRecompensas por reglas:\n- rachas\n- nº de verdes\n- periodo (1→15)\nDesbloqueo visual" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="1225" width="620" height="115" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="C12" value="Fin de día / revisión\nUsuario puede:\n- editar objetivos\n- añadir recordatorio\n- escribir pensamientos\n- exportar/imprimir\nEstado queda guardado" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL3">
+          <mxGeometry x="30" y="1360" width="620" height="120" as="geometry"/>
+        </mxCell>
+
+        <!-- Edges C -->
+        <mxCell id="eC1C2" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C1" target="C2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC2C3" value="No" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C2" target="C3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC2C6" value="Sí" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C2" target="C6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC3C4" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C3" target="C4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC4C5" value="si detalle" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C4" target="C5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC4C6" value="continuar día" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C4" target="C6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC6C7" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C6" target="C7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC7C8" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C7" target="C8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC8C9" value="Sí" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C8" target="C9"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC8C10" value="No" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C8" target="C10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC9C10" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C9" target="C10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC10C11" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C10" target="C11"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eC11C12" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="SL3" source="C11" target="C12"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- =========================
+             D) VISTAS + EXTRAS + SYNC
+        ========================== -->
+
+        <mxCell id="D1" value="Navegación (barra inferior)\nDiaria / Semanal / Mensual / Anual\n+ Accesos: Álbum / Recordatorios / Pensamientos\n+ Ajustes" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;fontStyle=1;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="70" width="880" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D2" value="Vista semanal\n7 hexágonos (L-D)\nCada uno: estado del día\nTocar hexágono → abrir detalle (vista diaria)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="170" width="420" height="105" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D3" value="Vista mensual\n30/31 hexágonos según mes\nSolo visual (sin texto)\nEstado por color/neutro\nTocar → detalle (vista diaria)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="295" width="420" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D4" value="Vista anual\n365 hexágonos\nSolo visual (sin texto)\nIndicadores inicio de mes (opcional)\nTocar → detalle (vista diaria)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="425" width="420" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D5" value="Vista álbum\nFotos por objetivo\nDoble cámara simultánea\nPrivado / compartido con amigos\nReacciones (si compartido)\nExportar collage (día/mes/año)\nCompartir redes (logo + stats)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="470" y="170" width="440" height="160" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D6" value="Vista recordatorios\nLista auxiliar (no hábitos)\nPuntual o recurrente\nRepetición: diaria/semanal/mensual/anual\nNo afecta estado del día" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="470" y="350" width="440" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D7" value="Vista pensamientos\nDiario emocional (texto)\nEntradas con fecha\nNo afecta hexágonos\nIA básica opcional:\nresumen semanal/mensual\npatrones emocionales" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="470" y="490" width="440" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D8" value="Ajustes\n- Modo color/neutro\n- Qué cuenta/no cuenta\n- Notificaciones\n- Recompensas\n- Foto por objetivo\n- Idiomas (i18n)\n- Suscripción premium\n- Widget\n- Exportar/Imprimir\n- Empresa (equipo)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;fontStyle=1;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="555" width="420" height="170" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D9" value="Sincronización\nCuando hay internet:\n- subir cambios locales\n- descargar cambios nube\n- backup\n- modo compartido (amigos/empresa)\n- IA\n- suscripción/anuncios\nAutomática (sin fricción)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="745" width="880" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D10" value="Compatibilidad\nMóvil + ordenador\niOS / Android / Windows / macOS / Linux\nMisma lógica y vistas\nLayout responsive por tamaño de pantalla" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="885" width="880" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D11" value="Internacionalización\nApp traducible a cualquier idioma\nIdioma inicial: ES\n(EN y otros en fases)\nFormatos fecha/hora/números por región" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="995" width="880" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D12" value="Empresa (detalle)\nCrear/entrar equipo (código/invitación)\nAsignar objetivos por persona\nEmpleado ve objetivos asignados en su diaria\nResponsable ve progreso agregado\n(no detalle personal sensible)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="1105" width="880" height="115" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D13" value="Rol numérico (detalle)\nObjetivo puede tener valor numérico\nEj.: +200€ por entrega\nSumatorios y estadísticas\n(no obligatorio para todos)" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#36374B;" vertex="1" parent="SL4">
+          <mxGeometry x="30" y="1240" width="880" height="90" as="geometry"/>
+        </mxCell>
+
+        <!-- Cross-lane connectors to show main path -->
+        <mxCell id="x1" value="→ Configuración inicial" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="A7" target="B1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="x2" value="→ Vista diaria" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="B11" target="C1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="x3" value="Navegar" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="C12" target="D1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="x4" value="Semanal/Mensual/Anual\n→ detalle día" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="D2" target="C1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="x5" value="Mensual → detalle" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="D3" target="C1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="x6" value="Anual → detalle" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="D4" target="C1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="x7" value="Álbum ↔ objetivo" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="C9" target="D5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="x8" value="Recordatorios ↔ día" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="D6" target="C12">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="x9" value="Pensamientos ↔ día" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="D7" target="C12">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="x10" value="Sync (si internet)" style="endArrow=block;html=1;strokeColor=#36374B;" edge="1" parent="1" source="A4" target="D9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
